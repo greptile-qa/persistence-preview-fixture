@@ -5,7 +5,7 @@ const headers = {
   "/": { "Content-Type": "text/html; charset=utf-8" },
   "/report.html": {
     "Content-Type": "text/html; charset=utf-8",
-    "Content-Security-Policy": "frame-ancestors 'none'",
+    "Content-Security-Policy": "frame-ancestors 'self'",
   },
 };
 
